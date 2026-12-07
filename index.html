@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BriefReady · ScopeNote</title>
+<link rel="stylesheet" href="style.css"><header><b>ScopeNote</b><span>Brief review workspace</span></header><main>
+<h1>BriefReady</h1><p class="intro">Turn a client request into a brief you can quote with confidence.</p>
+<section><div class="row"><label for="input">Client request</label><button id="example" class="light">Use an example</button></div>
+<textarea id="input" rows="5" maxlength="12000" placeholder="Paste your client’s original message here…"></textarea><div class="row"><small>Processed on this device. Reloading clears the review.</small><button id="run">Review request</button></div></section>
+<p id="status" role="status"></p><article hidden id="result"><h2>Scope review</h2><details open><summary>Original request</summary><blockquote id="original"></blockquote></details><div id="findings"></div><h2>Prepare your reply</h2><p>Edit each section before copying it to your client.</p><div id="outputs"></div></article></main><script src="review.js"></script><script src="app.js"></script></html>
